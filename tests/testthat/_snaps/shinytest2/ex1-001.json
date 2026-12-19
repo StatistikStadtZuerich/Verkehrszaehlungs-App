@@ -1,0 +1,31 @@
+{
+  "input": {
+    "input_1-direction": ""
+  },
+  "output": {
+    "results_1-cards_1-cards": {
+      "message": "",
+      "call": "NULL",
+      "type": [
+        "shiny.silent.error",
+        "validation"
+      ]
+    },
+    "results_1-plots_1-jahresentwicklung": {
+      "message": "",
+      "call": "NULL",
+      "type": [
+        "shiny.silent.error",
+        "validation"
+      ]
+    },
+    "results_1-plots_1-tagesgang": {
+      "message": "",
+      "call": "NULL",
+      "type": [
+        "shiny.silent.error",
+        "validation"
+      ]
+    }
+  }
+}
